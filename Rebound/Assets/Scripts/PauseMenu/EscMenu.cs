@@ -41,8 +41,15 @@ public class EscMenu : MonoBehaviour
             }
             else
             {
-                ipText.text = GetUserSteamID();
-                canvas.SetActive(true);
+                if (SteamManager.Initialized == true)
+                {
+                    ipText.text = GetUserSteamID();
+                }
+                else
+                {
+                    ipText.text = "Steamworks Not Initialized (Start steam dum dum)";
+                }
+                    canvas.SetActive(true);
                 Cursor.lockState = CursorLockMode.None;
             }
 
@@ -56,9 +63,9 @@ public class EscMenu : MonoBehaviour
 
     public void QuitToMenu()
     {
-        networkManager.StopClient();
+        
         networkManager.StopServer();
-
+        networkManager.StopClient();
     }
 
     public string GetUserSteamID()
