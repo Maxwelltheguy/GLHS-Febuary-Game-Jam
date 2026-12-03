@@ -9004,14 +9004,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 289521351400693372, guid: 01f315c4e893b9e4ab50a4fbc1421d79, type: 3}
-      propertyPath: transport
-      value: 
-      objectReference: {fileID: 1506810146}
-    - target: {fileID: 289521351400693372, guid: 01f315c4e893b9e4ab50a4fbc1421d79, type: 3}
-      propertyPath: offlineScene
-      value: Assets/Scenes/Main Menu (Test animations).unity
-      objectReference: {fileID: 0}
     - target: {fileID: 3667213627442644836, guid: 01f315c4e893b9e4ab50a4fbc1421d79, type: 3}
       propertyPath: modeDrop
       value: 
@@ -9063,14 +9055,6 @@ PrefabInstance:
     - target: {fileID: 4913056991471918080, guid: 01f315c4e893b9e4ab50a4fbc1421d79, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5407563442309924685, guid: 01f315c4e893b9e4ab50a4fbc1421d79, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6883863430324507170, guid: 01f315c4e893b9e4ab50a4fbc1421d79, type: 3}
-      propertyPath: m_Enabled
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12395,17 +12379,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1482708637}
   m_CullTransparentMesh: 1
---- !u!114 &1506810146 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6883863430324507170, guid: 01f315c4e893b9e4ab50a4fbc1421d79, type: 3}
-  m_PrefabInstance: {fileID: 1115248581}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e6e55fca1f4e4844593a3dd65a3ecb39, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &1506810148 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 289521351400693372, guid: 01f315c4e893b9e4ab50a4fbc1421d79, type: 3}

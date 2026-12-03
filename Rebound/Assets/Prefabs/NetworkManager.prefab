@@ -54,7 +54,7 @@ MonoBehaviour:
   headlessStartMode: 0
   editorAutoStart: 0
   sendRate: 60
-  offlineScene: Assets/Scenes/Main Menu (OLD).unity
+  offlineScene: Assets/Scenes/Main Menu (Test animations).unity
   onlineScene: Assets/Scenes/rb_void_01.unity
   offlineSceneLoadDelay: 0
   transport: {fileID: 5407563442309924685}
