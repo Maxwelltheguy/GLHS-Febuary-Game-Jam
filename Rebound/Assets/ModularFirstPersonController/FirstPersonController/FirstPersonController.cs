@@ -9,6 +9,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using Mirror;
+using Rewired;
 
 #if UNITY_EDITOR
     using UnityEditor;
@@ -18,6 +19,8 @@ using Mirror;
 public class FirstPersonController : NetworkBehaviour
 {
     private Rigidbody rb;
+
+    Player player;
 
     #region Camera Movement Variables
 
@@ -143,6 +146,7 @@ public class FirstPersonController : NetworkBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody>();
+        player = ReInput.players.GetPlayer(0);
         sfxController = GetComponent<PlayerSFXController>();
 
         crosshairObject = GetComponentInChildren<Image>();
@@ -218,16 +222,16 @@ public class FirstPersonController : NetworkBehaviour
         // Control camera movement
         if(cameraCanMove)
         {
-            yaw = transform.localEulerAngles.y + Input.GetAxis("Mouse X") * mouseSensitivity;
+            yaw = transform.localEulerAngles.y + player.GetAxis("LookX") * mouseSensitivity;
 
             if (!invertCamera)
             {
-                pitch -= mouseSensitivity * Input.GetAxis("Mouse Y");
+                pitch -= mouseSensitivity * player.GetAxis("LookY");
             }
             else
             {
                 // Inverted Y
-                pitch += mouseSensitivity * Input.GetAxis("Mouse Y");
+                pitch += mouseSensitivity * player.GetAxis("LookY");
             }
 
             // Clamp pitch between lookAngle

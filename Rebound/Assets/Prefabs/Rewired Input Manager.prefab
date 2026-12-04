@@ -27,7 +27,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.39666668, y: 0.39666668, z: 0.39666668}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -210,14 +210,46 @@ MonoBehaviour:
       _descriptiveName: System
       _key: system_player
       _startPlaying: 1
-      _defaultJoystickMaps: []
+      _defaultJoystickMaps:
+      - _enabled: 1
+        _categoryId: 0
+        _layoutId: 0
       _defaultMouseMaps: []
-      _defaultKeyboardMaps: []
+      _defaultKeyboardMaps:
+      - _enabled: 1
+        _categoryId: 0
+        _layoutId: 0
       _defaultCustomControllerMaps: []
       _startingCustomControllers: []
       _assignMouseOnStart: 1
       _assignKeyboardOnStart: 1
       _excludeFromControllerAutoAssignment: 1
+      _controllerMapLayoutManagerSettings:
+        _enabled: 1
+        _loadFromUserDataStore: 1
+        _ruleSets: []
+      _controllerMapEnablerSettings:
+        _enabled: 1
+        _ruleSets: []
+    - _id: 1
+      _name: Player0
+      _descriptiveName: Player0
+      _key: 
+      _startPlaying: 1
+      _defaultJoystickMaps:
+      - _enabled: 1
+        _categoryId: 0
+        _layoutId: 0
+      _defaultMouseMaps: []
+      _defaultKeyboardMaps:
+      - _enabled: 1
+        _categoryId: 0
+        _layoutId: 0
+      _defaultCustomControllerMaps: []
+      _startingCustomControllers: []
+      _assignMouseOnStart: 1
+      _assignKeyboardOnStart: 1
+      _excludeFromControllerAutoAssignment: 0
       _controllerMapLayoutManagerSettings:
         _enabled: 1
         _loadFromUserDataStore: 1
@@ -250,54 +282,114 @@ MonoBehaviour:
       _behaviorId: 0
       _userAssignable: 1
       _categoryId: 1
-    - _id: 3
-      _name: Up
-      _type: 1
-      _descriptiveName: Up
-      _positiveDescriptiveName: 
-      _negativeDescriptiveName: 
-      _key: up
-      _positiveKey: 
-      _negativeKey: 
-      _behaviorId: 0
-      _userAssignable: 1
-      _categoryId: 1
     - _id: 4
-      _name: Down
+      _name: Up/Down
+      _type: 0
+      _descriptiveName: Up/Down
+      _positiveDescriptiveName: Up
+      _negativeDescriptiveName: Down
+      _key: UI_Y
+      _positiveKey: up
+      _negativeKey: down
+      _behaviorId: 0
+      _userAssignable: 1
+      _categoryId: 1
+    - _id: 15
+      _name: Left/Right
+      _type: 0
+      _descriptiveName: Left/Right
+      _positiveDescriptiveName: Right
+      _negativeDescriptiveName: Left
+      _key: UI_X
+      _positiveKey: right
+      _negativeKey: left
+      _behaviorId: 0
+      _userAssignable: 1
+      _categoryId: 1
+    - _id: 7
+      _name: MoveX
+      _type: 0
+      _descriptiveName: Move X
+      _positiveDescriptiveName: Move Right
+      _negativeDescriptiveName: Move Left
+      _key: moveX
+      _positiveKey: moveX+
+      _negativeKey: moveX-
+      _behaviorId: 0
+      _userAssignable: 1
+      _categoryId: 2
+    - _id: 8
+      _name: MoveY
+      _type: 0
+      _descriptiveName: Move Y
+      _positiveDescriptiveName: Move Forward
+      _negativeDescriptiveName: Move Backwards
+      _key: moveY
+      _positiveKey: moveY+
+      _negativeKey: moveY-
+      _behaviorId: 0
+      _userAssignable: 1
+      _categoryId: 2
+    - _id: 9
+      _name: Throw
       _type: 1
-      _descriptiveName: Down
+      _descriptiveName: Throw Plunger
       _positiveDescriptiveName: 
       _negativeDescriptiveName: 
-      _key: down
+      _key: throw
       _positiveKey: 
       _negativeKey: 
       _behaviorId: 0
       _userAssignable: 1
-      _categoryId: 1
-    - _id: 5
-      _name: Left
+      _categoryId: 2
+    - _id: 10
+      _name: Jump
       _type: 1
-      _descriptiveName: Left
+      _descriptiveName: Jump
       _positiveDescriptiveName: 
       _negativeDescriptiveName: 
-      _key: left
+      _key: jump
       _positiveKey: 
       _negativeKey: 
       _behaviorId: 0
       _userAssignable: 1
-      _categoryId: 1
-    - _id: 6
-      _name: Right
+      _categoryId: 2
+    - _id: 11
+      _name: Dash
       _type: 1
-      _descriptiveName: Right
+      _descriptiveName: Dash
       _positiveDescriptiveName: 
       _negativeDescriptiveName: 
-      _key: right
+      _key: dash
       _positiveKey: 
       _negativeKey: 
       _behaviorId: 0
       _userAssignable: 1
-      _categoryId: 1
+      _categoryId: 2
+    - _id: 12
+      _name: LookX
+      _type: 0
+      _descriptiveName: Look X
+      _positiveDescriptiveName: Look Right
+      _negativeDescriptiveName: Look Left
+      _key: lookX
+      _positiveKey: lookX+
+      _negativeKey: lookX-
+      _behaviorId: 0
+      _userAssignable: 1
+      _categoryId: 2
+    - _id: 14
+      _name: LookY
+      _type: 0
+      _descriptiveName: Look Y
+      _positiveDescriptiveName: Look Up
+      _negativeDescriptiveName: Look Down
+      _key: lookY
+      _positiveKey: lookY+
+      _negativeKey: lookY-
+      _behaviorId: 0
+      _userAssignable: 1
+      _categoryId: 2
     actionCategories:
     - _name: Default
       _descriptiveName: Default
@@ -322,9 +414,9 @@ MonoBehaviour:
       - categoryId: 0
         actionIds: 
       - categoryId: 1
-        actionIds: 010000000200000003000000040000000500000006000000
+        actionIds: 0100000002000000040000000f000000
       - categoryId: 2
-        actionIds: 
+        actionIds: 0700000008000000090000000a0000000b0000000c0000000e000000
     inputBehaviors:
     - _id: 0
       _name: Default
@@ -378,7 +470,102 @@ MonoBehaviour:
       _descriptiveName: Default
       _key: 
       _id: 0
-    joystickMaps: []
+    joystickMaps:
+    - id: 0
+      categoryId: 0
+      layoutId: 0
+      name: 
+      hardwareGuidString: 83b427e4-086f-47f3-bb06-be266abd1ca5
+      customControllerUid: 0
+      actionElementMaps:
+      - _actionCategoryId: 0
+        _actionId: 4
+        _elementType: 1
+        _elementIdentifierId: 21
+        _axisRange: 0
+        _invert: 0
+        _axisContribution: 1
+        _keyboardKeyCode: 0
+        _modifierKey1: 0
+        _modifierKey2: 0
+        _modifierKey3: 0
+      - _actionCategoryId: 0
+        _actionId: 4
+        _elementType: 1
+        _elementIdentifierId: 19
+        _axisRange: 0
+        _invert: 0
+        _axisContribution: 0
+        _keyboardKeyCode: 0
+        _modifierKey1: 0
+        _modifierKey2: 0
+        _modifierKey3: 0
+      - _actionCategoryId: 0
+        _actionId: 15
+        _elementType: 1
+        _elementIdentifierId: 20
+        _axisRange: 0
+        _invert: 0
+        _axisContribution: 0
+        _keyboardKeyCode: 0
+        _modifierKey1: 0
+        _modifierKey2: 0
+        _modifierKey3: 0
+      - _actionCategoryId: 0
+        _actionId: 15
+        _elementType: 1
+        _elementIdentifierId: 22
+        _axisRange: 0
+        _invert: 0
+        _axisContribution: 1
+        _keyboardKeyCode: 0
+        _modifierKey1: 0
+        _modifierKey2: 0
+        _modifierKey3: 0
+      - _actionCategoryId: 0
+        _actionId: 1
+        _elementType: 1
+        _elementIdentifierId: 4
+        _axisRange: 0
+        _invert: 0
+        _axisContribution: 0
+        _keyboardKeyCode: 0
+        _modifierKey1: 0
+        _modifierKey2: 0
+        _modifierKey3: 0
+      - _actionCategoryId: 0
+        _actionId: 2
+        _elementType: 1
+        _elementIdentifierId: 5
+        _axisRange: 0
+        _invert: 0
+        _axisContribution: 0
+        _keyboardKeyCode: 0
+        _modifierKey1: 0
+        _modifierKey2: 0
+        _modifierKey3: 0
+      - _actionCategoryId: 0
+        _actionId: 12
+        _elementType: 0
+        _elementIdentifierId: 2
+        _axisRange: 0
+        _invert: 0
+        _axisContribution: 0
+        _keyboardKeyCode: 0
+        _modifierKey1: 0
+        _modifierKey2: 0
+        _modifierKey3: 0
+      - _actionCategoryId: 0
+        _actionId: 14
+        _elementType: 0
+        _elementIdentifierId: 3
+        _axisRange: 0
+        _invert: 0
+        _axisContribution: 0
+        _keyboardKeyCode: 0
+        _modifierKey1: 0
+        _modifierKey2: 0
+        _modifierKey3: 0
     keyboardMaps:
     - id: 0
       categoryId: 0
@@ -458,8 +645,8 @@ MonoBehaviour:
     customControllers: []
     controllerMapLayoutManagerRuleSets: []
     controllerMapEnablerRuleSets: []
-    playerIdCounter: 1
-    actionIdCounter: 7
+    playerIdCounter: 2
+    actionIdCounter: 16
     actionCategoryIdCounter: 3
     inputBehaviorIdCounter: 1
     mapCategoryIdCounter: 1
@@ -467,7 +654,7 @@ MonoBehaviour:
     keyboardLayoutIdCounter: 1
     mouseLayoutIdCounter: 1
     customControllerLayoutIdCounter: 1
-    joystickMapIdCounter: 0
+    joystickMapIdCounter: 1
     keyboardMapIdCounter: 1
     mouseMapIdCounter: 0
     customControllerMapIdCounter: 0
