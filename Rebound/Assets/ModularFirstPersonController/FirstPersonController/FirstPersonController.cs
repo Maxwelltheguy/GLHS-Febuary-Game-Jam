@@ -377,7 +377,7 @@ public class FirstPersonController : NetworkBehaviour
 
         #endregion
 
-        if (Input.GetKeyDown(KeyCode.LeftShift))
+        if (player.GetButtonDown("Dash"))
         {
             if (canDash)
             {
@@ -412,7 +412,7 @@ public class FirstPersonController : NetworkBehaviour
         if (playerCanMove)
         {
             // Calculate how fast we should be moving
-            Vector3 targetVelocity = new Vector3(player.GetAxis("MoveX"), 0, player.GetAxis("Vertical"));
+            Vector3 targetVelocity = new Vector3(player.GetAxis("MoveX"), 0, player.GetAxis("MoveY"));
 
             // Checks if player is walking and isGrounded
             // Will allow head bob

@@ -334,6 +334,18 @@ MonoBehaviour:
       _userAssignable: 1
       _categoryId: 2
     - _id: 9
+      _name: Slap
+      _type: 1
+      _descriptiveName: Slap
+      _positiveDescriptiveName: 
+      _negativeDescriptiveName: 
+      _key: slap
+      _positiveKey: 
+      _negativeKey: 
+      _behaviorId: 0
+      _userAssignable: 1
+      _categoryId: 2
+    - _id: 16
       _name: Throw
       _type: 1
       _descriptiveName: Throw Plunger
@@ -419,7 +431,7 @@ MonoBehaviour:
       - categoryId: 1
         actionIds: 0100000002000000040000000f000000
       - categoryId: 2
-        actionIds: 0700000008000000090000000a0000000b0000000c0000000e000000
+        actionIds: 070000000800000010000000090000000a0000000b0000000c0000000e000000
     inputBehaviors:
     - _id: 0
       _name: Default
@@ -605,7 +617,18 @@ MonoBehaviour:
       - _actionCategoryId: 0
         _actionId: 11
         _elementType: 1
-        _elementIdentifierId: 7
+        _elementIdentifierId: 5
+        _axisRange: 0
+        _invert: 0
+        _axisContribution: 0
+        _keyboardKeyCode: 0
+        _modifierKey1: 0
+        _modifierKey2: 0
+        _modifierKey3: 0
+      - _actionCategoryId: 0
+        _actionId: 16
+        _elementType: 1
+        _elementIdentifierId: 13
         _axisRange: 0
         _invert: 0
         _axisContribution: 0
@@ -616,7 +639,7 @@ MonoBehaviour:
       - _actionCategoryId: 0
         _actionId: 9
         _elementType: 1
-        _elementIdentifierId: 13
+        _elementIdentifierId: 11
         _axisRange: 0
         _invert: 0
         _axisContribution: 0
@@ -795,9 +818,20 @@ MonoBehaviour:
         _modifierKey2: 0
         _modifierKey3: 0
       - _actionCategoryId: 0
-        _actionId: 9
+        _actionId: 16
         _elementType: 1
         _elementIdentifierId: 3
+        _axisRange: 0
+        _invert: 0
+        _axisContribution: 0
+        _keyboardKeyCode: 0
+        _modifierKey1: 0
+        _modifierKey2: 0
+        _modifierKey3: 0
+      - _actionCategoryId: 0
+        _actionId: 9
+        _elementType: 1
+        _elementIdentifierId: 4
         _axisRange: 0
         _invert: 0
         _axisContribution: 0
@@ -810,7 +844,7 @@ MonoBehaviour:
     controllerMapLayoutManagerRuleSets: []
     controllerMapEnablerRuleSets: []
     playerIdCounter: 2
-    actionIdCounter: 16
+    actionIdCounter: 17
     actionCategoryIdCounter: 3
     inputBehaviorIdCounter: 1
     mapCategoryIdCounter: 1

@@ -4,6 +4,7 @@ using UnityEngine;
 using Mirror;
 using System.Threading;
 using TMPro;
+using Rewired;
 
 public class NetPlayerManager : NetworkBehaviour
 {
@@ -30,6 +31,8 @@ public class NetPlayerManager : NetworkBehaviour
     [SyncVar] public string playerName;
     [SyncVar] public int myPlayerNumber;
 
+    Player player;
+
     void Start()
     {
         //Check weather the player object belongs to the client or not and turn on the script and camera if so
@@ -39,6 +42,8 @@ public class NetPlayerManager : NetworkBehaviour
             myCamera.enabled = true;
 
         }
+
+        player = ReInput.players.GetPlayer(0);
 
         networkManager = FindObjectOfType<NetworkManager>();
         sfxController = GetComponent<PlayerSFXController>();
@@ -92,7 +97,7 @@ public class NetPlayerManager : NetworkBehaviour
         {
             meleeObject.SetActive(false);
         }
-        if (Input.GetMouseButtonDown(0) & isLocalPlayer)
+        if (player.GetButtonDown("Throw") & isLocalPlayer)
         {
             if (plungerActive)
             {
@@ -113,7 +118,7 @@ public class NetPlayerManager : NetworkBehaviour
             
             
         }
-        else if (Input.GetMouseButtonDown(1) & isLocalPlayer)
+        else if (player.GetButtonDown("Slap") & isLocalPlayer)
         {
             meleeTimer = 10;
             animator.SetTrigger("Slap");
