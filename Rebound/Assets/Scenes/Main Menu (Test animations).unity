@@ -4320,50 +4320,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1057778451271918018, guid: b1609eba398bd5d48b564bb9d2cef977, type: 3}
-      propertyPath: _userData.mouseMapIdCounter
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1057778451271918018, guid: b1609eba398bd5d48b564bb9d2cef977, type: 3}
-      propertyPath: _userData.mouseMaps.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1057778451271918018, guid: b1609eba398bd5d48b564bb9d2cef977, type: 3}
-      propertyPath: _userData.players.Array.data[1]._defaultMouseMaps.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1057778451271918018, guid: b1609eba398bd5d48b564bb9d2cef977, type: 3}
-      propertyPath: _userData.mouseMaps.Array.data[0].actionElementMaps.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 1057778451271918018, guid: b1609eba398bd5d48b564bb9d2cef977, type: 3}
-      propertyPath: _userData.players.Array.data[1]._defaultMouseMaps.Array.data[0]._enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1057778451271918018, guid: b1609eba398bd5d48b564bb9d2cef977, type: 3}
-      propertyPath: _userData.mouseMaps.Array.data[0].actionElementMaps.Array.data[0]._actionId
-      value: 12
-      objectReference: {fileID: 0}
-    - target: {fileID: 1057778451271918018, guid: b1609eba398bd5d48b564bb9d2cef977, type: 3}
-      propertyPath: _userData.mouseMaps.Array.data[0].actionElementMaps.Array.data[1]._actionId
-      value: 14
-      objectReference: {fileID: 0}
-    - target: {fileID: 1057778451271918018, guid: b1609eba398bd5d48b564bb9d2cef977, type: 3}
-      propertyPath: _userData.mouseMaps.Array.data[0].actionElementMaps.Array.data[0]._elementType
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1057778451271918018, guid: b1609eba398bd5d48b564bb9d2cef977, type: 3}
-      propertyPath: _userData.mouseMaps.Array.data[0].actionElementMaps.Array.data[1]._elementType
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1057778451271918018, guid: b1609eba398bd5d48b564bb9d2cef977, type: 3}
-      propertyPath: _userData.mouseMaps.Array.data[0].actionElementMaps.Array.data[0]._elementIdentifierId
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1057778451271918018, guid: b1609eba398bd5d48b564bb9d2cef977, type: 3}
-      propertyPath: _userData.mouseMaps.Array.data[0].actionElementMaps.Array.data[1]._elementIdentifierId
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 4316298041924294413, guid: b1609eba398bd5d48b564bb9d2cef977, type: 3}
       propertyPath: m_Name
       value: Rewired Input Manager
@@ -7321,7 +7277,7 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1115248582}
         m_TargetAssemblyTypeName: ServerSettings, Assembly-CSharp
         m_MethodName: ChangeMapToValue
         m_Mode: 1
@@ -11935,6 +11891,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 01f315c4e893b9e4ab50a4fbc1421d79, type: 3}
+--- !u!114 &1115248582 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3667213627442644836, guid: 01f315c4e893b9e4ab50a4fbc1421d79, type: 3}
+  m_PrefabInstance: {fileID: 1115248581}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a15e21655886b5c44a5edb77ae5b5e95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1128726810
 GameObject:
   m_ObjectHideFlags: 0
@@ -21990,7 +21957,7 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1115248582}
         m_TargetAssemblyTypeName: ServerSettings, Assembly-CSharp
         m_MethodName: SetGamemode
         m_Mode: 1
@@ -22635,6 +22602,7 @@ SceneRoots:
   - {fileID: 1108227365}
   - {fileID: 264144958}
   - {fileID: 432725457}
+  - {fileID: 1899490447}
   - {fileID: 972979004}
   - {fileID: 1936084877}
   - {fileID: 1655887474}
@@ -22644,5 +22612,4 @@ SceneRoots:
   - {fileID: 298396430}
   - {fileID: 1061588878}
   - {fileID: 373661755}
-  - {fileID: 1899490447}
   - {fileID: 1787904620}

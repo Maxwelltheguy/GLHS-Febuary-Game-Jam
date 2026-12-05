@@ -341,11 +341,11 @@ public class FirstPersonController : NetworkBehaviour
         #region Jump
 
         // Gets input and calls jump method
-        if(enableJump && Input.GetKeyDown(jumpKey) && isGrounded)
+        if(enableJump && player.GetButtonDown("Jump") && isGrounded)
         {
             Jump(0);
         }
-        else if(enableJump && Input.GetKeyDown(jumpKey) && canDoubleJump)
+        else if(enableJump && player.GetButtonDown("Jump") && canDoubleJump)
         {
             rb.velocity = new Vector3(rb.velocity.x, 0, rb.velocity.z);
             Jump(0);
@@ -412,7 +412,7 @@ public class FirstPersonController : NetworkBehaviour
         if (playerCanMove)
         {
             // Calculate how fast we should be moving
-            Vector3 targetVelocity = new Vector3(Input.GetAxis("Horizontal"), 0, Input.GetAxis("Vertical"));
+            Vector3 targetVelocity = new Vector3(player.GetAxis("MoveX"), 0, player.GetAxis("Vertical"));
 
             // Checks if player is walking and isGrounded
             // Will allow head bob
@@ -426,7 +426,7 @@ public class FirstPersonController : NetworkBehaviour
             }
 
             // All movement calculations shile sprint is active
-            if (enableSprint && Input.GetKey(sprintKey) && sprintRemaining > 0f && !isSprintCooldown)
+            if (enableSprint && player.GetButton("Dash") && sprintRemaining > 0f && !isSprintCooldown)
             {
                 targetVelocity = transform.TransformDirection(targetVelocity) * sprintSpeed;
 

@@ -63,9 +63,9 @@ public class EscMenu : MonoBehaviour
 
     public void QuitToMenu()
     {
-        
-        networkManager.StopServer();
         networkManager.StopClient();
+        networkManager.StopServer();
+        
     }
 
     public string GetUserSteamID()
