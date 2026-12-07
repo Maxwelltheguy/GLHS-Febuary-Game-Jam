@@ -7402,11 +7402,11 @@ MonoBehaviour:
   m_Value: 0
   m_Options:
     m_Options:
-    - m_Text: Void
+    - m_Text: Void_01
       m_Image: {fileID: 0}
-    - m_Text: Void02
+    - m_Text: Void_02
       m_Image: {fileID: 0}
-    - m_Text: Level 2
+    - m_Text: Beach_01
       m_Image: {fileID: 0}
   m_OnValueChanged:
     m_PersistentCalls:

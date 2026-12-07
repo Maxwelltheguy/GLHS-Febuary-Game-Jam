@@ -184,7 +184,7 @@ MonoBehaviour:
   levelScenes:
   - rb_void_01
   - rb_void_02
-  - rb_level2_01
+  - rb_beach_01
   gamemodes:
   - classic
   sceneDrop: {fileID: 0}
